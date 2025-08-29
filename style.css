@@ -1,0 +1,75 @@
+       
+       *{margin: 0;padding: 0;box-sizing: border-box;}
+        body{width: 100%;min-height: 100vh;}
+        .Wrapper{min-height: 100vh;}
+        .HeroSection{min-height: 40rem;padding-left: 2rem;background-image: url(images/mobile/image-hero.jpg);background-position: center;background-size:cover;font-family:'Josefin Sans',sans-serif;padding: 3rem;}
+        .HeroSection ul{display: none;}
+        .LogoDiv{display: flex;justify-content: space-between;}
+        #hamburger-img{display: block;}
+        header{border: 3px solid white;margin-top:10rem;padding: 1.5rem;font-size: 2rem;color: white;width: clamp(2rem,80vw,30rem);}
+
+
+        .Interactive_Section{display: flex;flex-direction: column;justify-content: center;align-items: center;text-align: center;}
+        .Interactive_Section img{width: clamp(10rem,32rem,80vw);margin-top: 5rem;}
+        .Interactive_Section_Context{background-color: white;padding: 2rem;display: flex;flex-direction: column;gap: 1rem;max-width: 35rem;}
+        h1{font-family:'Josefin Sans',sans-serif;}
+        .Interactive_Section_Context p{line-height: 1.7rem;max-width: 25rem;place-self: center;font-family: 'Alata',sans-serif;color: gray;}
+
+
+        .Grid_Section{display: grid;grid-template-areas:"Our_Creations" "Image_Gallery" "Button";min-height: 50rem;text-align: center;margin-top: 5rem;grid-template-rows: 10rem auto 10rem;}
+        .Our_Creations{grid-area: Our_Creations;place-content: center;font-family:'Josefin Sans',sans-serif;}
+        .Image_Gallery{display: grid;grid-area:Image_Gallery;grid-template-areas:
+        "img1"
+        "img2"
+        "img3"
+        "img4"
+        "img5"
+        "img6"
+        "img7"
+        "img8";gap: 2rem;font-family:'Josefin Sans',sans-serif;}
+        .Image_Gallery img{width: clamp(15rem,30rem,80vw);}
+        .ImageDiv{position: relative;}
+        h2{position: absolute;bottom: 2.5rem;left: 30%;text-align: start;color: white;}
+        Button{grid-area: Button;letter-spacing: 0.5rem;width: 10rem;height:2.8rem;background-color: white;border: 2px solid black;margin-top: 3rem;transition: all 1s;font-family:'Alata',sans-serif;font-weight: 400;}
+        Button:hover{background-color: black;color: white;}
+
+
+        Footer{background-color: black;min-height: 25rem;padding-top: 2rem;padding-bottom: 1rem;display: flex;flex-direction: column;justify-content: center;align-items: center;text-align: center;gap: 3rem;font-family:'Alata',sans-serif;}
+        .Footer_Logo_Ul{display: flex;flex-direction: column;gap: 2rem;}
+        .Footer_Icons_P{display: flex;flex-direction: column;gap: 2rem;}
+        .Footer_Icons_P img{transition: all 0.5s cubic-bezier(.01,-0.75,1,2.15);}
+        .Footer_Icons_P img:hover{transform: rotateZ(15deg)scale(1.7);}
+        .Icons {display: flex;gap: 1.5rem;place-self: center;}
+        Footer ul{color: white;list-style: none;display: flex;flex-direction: column;gap: 1.5rem;}
+        li{position: relative;}
+        li::after{position: absolute;content: "";width: 25%;height: 3.5px;background-color: white;bottom: -5px;left: 38%;opacity: 0;transition: all 1.5s cubic-bezier(.01,-0.75,1,2.15);border-radius: 5rem;}
+        li:hover::after{opacity: 1;}
+        Footer p{color: hsl(0, 0%, 85%);}
+
+        @media(min-width:950px){
+            .HeroSection{background-image: url(images/desktop/image-hero.jpg);}
+            .LogoDiv ul{display:flex;list-style: none;gap: 4rem;font-weight: 400;font-family:'Alata',sans-serif;color: white;}
+            .img_ul{width: 40rem;display: flex;align-items: end;}
+            #hamburger-img{display: none;}
+            header{font-size: 3rem;}
+
+            .Interactive_Section{flex-direction: row;min-height: 30rem;}
+            .Interactive_Section Img{position: relative;left: 5rem;}
+            .Interactive_Section_Context{position: relative;left: -5rem;bottom: -6rem;}
+
+            .Grid_Section{grid-template-areas:
+                 "Our_Creations Button"
+                 "Image_Gallery Image_Gallery";}
+            .Image_Gallery{grid-template-areas: 
+                "img1 img2 img3 img4"
+                "img5 img6 img7 img8";justify-self: center;gap: 1.5rem;}
+            .Image_Gallery img{width:clamp(5px,12rem,16rem);}
+            .ImageDiv{position: relative;overflow: hidden;}
+            .ImageDiv::after{position: absolute;content: '';width: 30rem;height: 25rem;background-color: hsl(0, 0%, 85%);z-index: 2;top: 100%;left: 0;transition: all 1.5s;opacity: 0;}
+            .ImageDiv:hover::after{transform: translateY(-100%);opacity: 0.5;}
+            h2{top: 75%;left: 2rem;}
+            
+            Footer{flex-direction: row;justify-content: space-around;min-height: 15rem;}
+            Footer ul{flex-direction: row;}
+            
+    }
